@@ -5,3 +5,6 @@ __pycache__/
 
 # Personal editor settings
 .claude/settings.local.json
+
+# Promo video lives on the GitHub Release, not in the repo
+promo/*.mp4
